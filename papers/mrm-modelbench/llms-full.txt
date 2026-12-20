@@ -1,7 +1,7 @@
 # MRM-ModelBench v1.0 — Machine-Readable Research Digest (/llms-full.txt)
 > Title: Architecture Over Model Scale: Longitudinal Multi-Model Failure Telemetry (24.00B Tokens) and Cross-Frontier Evaluation of Machine-Readable Marketing (MRM-ModelBench v1.0)
 > Author: Valeriy Kurzemnek (https://kurzemnek.ru/method)
-> Series: Machine-Readable Marketing (MRM v2.0) — Working Paper ID: `MRM-WP-2026-03-v1.0` (CERN Zenodo Preprint Series)
+> Series: Machine-Readable Marketing (MRM v2.0) — CERN Zenodo Preprint DOI: [`10.5281/zenodo.25452123`](https://doi.org/10.5281/zenodo.25452123) (Permanent Concept DOI: [`10.5281/zenodo.25442901`](https://doi.org/10.5281/zenodo.25442901))
 > Repository: https://github.com/kurzemnek/mrm-modelbench
 > License: MIT
 

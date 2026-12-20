@@ -7,6 +7,7 @@ authors:
     affiliation: "Zerocoder; Machine-Readable Marketing Lab"
     website: "https://kurzemnek.ru"
 version: "1.0.0"
+doi: "10.5281/zenodo.25452123"
 date-released: "2026-12-20"
 license: "MIT"
 url: "https://kurzemnek.ru/method"

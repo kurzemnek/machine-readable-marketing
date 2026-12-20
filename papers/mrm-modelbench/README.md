@@ -1,8 +1,8 @@
 # MRM-ModelBench v1.0 & 24.00B-Token Multi-Model Production Telemetry
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT) [![MRM Standard](https://img.shields.io/badge/Standard-MRM%20v2.0-0284c7)](https://kurzemnek.ru/method)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25442901.svg)](https://doi.org/10.5281/zenodo.25442901) [![Version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25452123.svg)](https://doi.org/10.5281/zenodo.25452123) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT) [![MRM Standard](https://img.shields.io/badge/Standard-MRM%20v2.0-0284c7)](https://kurzemnek.ru/method)
 
-> **Paper III in the Machine-Readable Marketing (MRM v2.0) Working Paper Series** — Working Paper ID: `MRM-WP-2026-03-v1.0` (CERN Zenodo Preprint Series)  
+> **Paper III in the Machine-Readable Marketing (MRM v2.0) Working Paper Series** — CERN Zenodo Preprint DOI: [`10.5281/zenodo.25452123`](https://doi.org/10.5281/zenodo.25452123) (Permanent Concept DOI: [`10.5281/zenodo.25442901`](https://doi.org/10.5281/zenodo.25442901))  
 > *(Companion to Paper I `MRM-GuardBench v1.2` [`10.5281/zenodo.25429504`](https://doi.org/10.5281/zenodo.25429504) and Paper II `MRM-WebBench v1.0` [`10.5281/zenodo.25447820`](https://doi.org/10.5281/zenodo.25447820))*  
 > **Canonical Specification & Proof Hub:** [https://kurzemnek.ru/method](https://kurzemnek.ru/method) · [https://kurzemnek.ru/proof](https://kurzemnek.ru/proof)  
 > **Preprints (PDF):** [`paper/MRM_ModelBench_Preprint_EN_v1.pdf`](paper/MRM_ModelBench_Preprint_EN_v1.pdf) (English) · [`paper/MRM_ModelBench_Paper_RU_v1.pdf`](paper/MRM_ModelBench_Paper_RU_v1.pdf) (Russian) · [`llms-full.txt`](llms-full.txt)  

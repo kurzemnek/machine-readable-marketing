@@ -16,7 +16,7 @@
    - **CERN Zenodo Preprint DOI:** [`10.5281/zenodo.25447820`](https://doi.org/10.5281/zenodo.25447820) (Concept [`10.5281/zenodo.25442911`](https://doi.org/10.5281/zenodo.25442911))  
    - **Artifacts:** [GitHub Repo (`kurzemnek/mrm-webbench`)](https://github.com/kurzemnek/mrm-webbench) · [`npx mrm-validator` on npm](https://www.npmjs.com/package/mrm-validator) · [Scholar Page](https://kurzemnek.github.io/mrm-webbench/) · [EN PDF](https://kurzemnek.ru/papers/MRM_WebBench_Preprint_EN_v1.pdf) · [RU PDF](https://kurzemnek.ru/papers/MRM_WebBench_Paper_RU_v1.pdf)
 3. **Paper III — Multi-Model Telemetry & Cross-Frontier Evaluation (`MRM-ModelBench v1.0`, archived in [`papers/mrm-modelbench/`](papers/mrm-modelbench/)):** *Architecture Over Model Scale: Longitudinal Multi-Model Failure Telemetry (24.00B Tokens) and Cross-Frontier Evaluation of Machine-Readable Marketing (`MRM-ModelBench v1.0`)*  
-   - **CERN Zenodo Permanent Concept DOI:** [`10.5281/zenodo.25442901`](https://doi.org/10.5281/zenodo.25442901)  
+   - **CERN Zenodo Preprint DOI:** [`10.5281/zenodo.25452123`](https://doi.org/10.5281/zenodo.25452123) (Concept [`10.5281/zenodo.25442901`](https://doi.org/10.5281/zenodo.25442901))  
    - **Artifacts:** [Standalone GitHub Repo (`kurzemnek/mrm-modelbench`)](https://github.com/kurzemnek/mrm-modelbench) · [Scholar Page](https://kurzemnek.github.io/mrm-modelbench/) · [`EN Preprint PDF`](papers/mrm-modelbench/paper/MRM_ModelBench_Preprint_EN_v1.pdf) · [`RU Preprint PDF`](papers/mrm-modelbench/paper/MRM_ModelBench_Paper_RU_v1.pdf)
 
 ---
