@@ -1,5 +1,7 @@
 # machine-readable-marketing
 
+> **Author & Academic Index (`Valeriy Kurzemnek`):** [ORCID `0009-0004-4620-8541`](https://orcid.org/0009-0004-4620-8541) · [Google Scholar](https://scholar.google.com/citations?user=Uky5-0kAAAAJ) · [SSRN Author `14392028`](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=14392028) · Papers on SSRN (`7848179`, `7848199`, `7848180`)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25442901.svg)](https://doi.org/10.5281/zenodo.25442901) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT) [![MRM Standard](https://img.shields.io/badge/Standard-MRM%20v2.0-0284c7)](https://kurzemnek.ru/method)
 
 Открытые наработки и эмпирическая трилогия стандарта **Машиночитаемый маркетинг (Machine-Readable Marketing, MRM v2.0)**: спецификация, скиллы, паки, построчно обезличенная мультимодельная телеметрия (`24.00B` токенов) и воспроизводимые стенды.  
